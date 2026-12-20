@@ -52,7 +52,7 @@ jobs:
              .download = ($base + "/module.zip")' \
             build/module/module.json > build/module/module.tmp
 
-          mv build/module/module.tmp build/module.json
+          mv build/module/module.tmp build/module/module.json
 
           cp build/module/module.json build/site/module.json
 
