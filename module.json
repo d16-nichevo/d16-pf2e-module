@@ -1,0 +1,76 @@
+{
+  "id": "d16-pf2e-module",
+  "title": "Deck16 PF2e Module",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "flags": {
+    "canUpload": true
+  },
+  "packs": [
+    {
+      "name": "d16-pf2e-active-effects",
+      "label": "Active Effects",
+      "path": "packs/d16-pf2e-active-effects",
+      "type": "ActiveEffect",
+      "system": "pf2e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "d16-pf2e-actors",
+      "label": "Actors",
+      "path": "packs/d16-pf2e-actors",
+      "type": "Actor",
+      "system": "pf2e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "d16-pf2e-items",
+      "label": "Items",
+      "path": "packs/d16-pf2e-items",
+      "type": "Item",
+      "system": "pf2e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "d16-pf2e-macros",
+      "label": "Macros",
+      "path": "packs/d16-pf2e-macros",
+      "type": "Macro",
+      "system": "pf2e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Deck16 PF2e Module",
+      "sorting": "a",
+	  "color": "#006400",
+      "packs": [
+        "d16-pf2e-active-effects",
+        "d16-pf2e-actors",
+        "d16-pf2e-items",
+		"d16-pf2e-macros"
+      ]
+    }
+  ],
+  "description": ""
+}
