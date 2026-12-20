@@ -1,5 +1,5 @@
-2026/12/20-16:42:19.430 b48 Recovering log #15
-2026/12/20-16:42:19.430 b48 Level-0 table #17: started
-2026/12/20-16:42:19.438 b48 Level-0 table #17: 2726 bytes OK
-2026/12/20-16:42:19.442 b48 Delete type=0 #15
-2026/12/20-16:42:19.442 b48 Delete type=3 #14
+2026/12/20-21:35:29.634 cfc Recovering log #21
+2026/12/20-21:35:29.634 cfc Level-0 table #24: started
+2026/12/20-21:35:29.638 cfc Level-0 table #24: 102639 bytes OK
+2026/12/20-21:35:29.643 cfc Delete type=0 #21
+2026/12/20-21:35:29.644 cfc Delete type=3 #19
