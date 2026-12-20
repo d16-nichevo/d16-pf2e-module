@@ -1,0 +1,71 @@
+
+name: Publish Foundry Module
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Prepare module
+        run: |
+          mkdir -p build/module build/site
+
+          git archive HEAD | tar -x -C build/module
+
+          rm -rf build/module/.github
+
+          touch build/site/.nojekyll
+
+          test -f build/module/module.json
+
+      - name: Update manifest
+        run: |
+          VERSION="1.0.${GITHUB_RUN_NUMBER}"
+          BASE="https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}"
+
+          jq \
+            --arg version "$VERSION" \
+            --arg base "$BASE" \
+            '.version = $version |
+             .manifest = ($base + "/module.json") |
+             .download = ($base + "/module.zip")' \
+            build/module/module.json > build/module/module.tmp
+
+          mv build/module/module.tmp build/module.json
+
+          cp build/module/module.json build/site/module.json
+
+      - name: Create module ZIP
+        run: |
+          cd build/module
+          zip -r ../site/module.zip .
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: build/site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
