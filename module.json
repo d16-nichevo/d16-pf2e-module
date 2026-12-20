@@ -9,8 +9,8 @@
   "flags": {
     "canUpload": true
   },
-  "manifest": "https://d16-nichevo.github.io/d16-pf2e-module/module.zip/module.json",
-  "download": "https://d16-nichevo.github.io/d16-pf2e-module/module.zip.zip",  
+  "manifest": "https://d16-nichevo.github.io/d16-pf2e-module/module.json",
+  "download": "https://d16-nichevo.github.io/d16-pf2e-module/module.zip",
   "packs": [
     {
       "name": "d16-pf2e-active-effects",
