@@ -65,14 +65,23 @@
     {
       "name": "Deck16 PF2e Module",
       "sorting": "a",
-	  "color": "#006400",
+      "color": "#006400",
       "packs": [
         "d16-pf2e-active-effects",
         "d16-pf2e-actors",
         "d16-pf2e-items",
-		"d16-pf2e-macros"
-      ]
+        "d16-pf2e-macros"
+      ],
+      "folders": []
     }
   ],
+  "authors": [
+    {
+      "name": "Nichevo",
+      "url": "https://deck16.net/contact",
+      "flags": {}
+    }
+  ],
+  "url": "https://github.com/d16-nichevo/d16-pf2e-module",
   "description": ""
 }
