@@ -1,3 +1,9 @@
+> [!TIP]
+> If you're just wanting to install quickly, here's the [Manifest URL](https://foundryvtt.com/article/modules/). Scroll down further for full installation instructions.
+> ```
+> https://d16-nichevo.github.io/d16-pf2e-module/module.json
+> ```
+
 # Deck16 PF2e Module
 
 This is a module for [Foundry VTT](https://foundryvtt.com/) for use with the [Pathfinder 2e System](https://foundryvtt.com/packages/pf2e).
@@ -14,6 +20,12 @@ This module is not really a polished public release. It is meant for myself and 
 * I don't want to spend the effort to polish it to a standard I'd feel comfortable for full public release. Especially because the rapidly-changing realms of Foundry and PF2e mean upkeep can be a lot of effort.
 * I'll be putting some homebrew things in here.
 * But if other people want to use this, great!
+
+# Example Content
+
+These are the kinds of things in this module. These screenshots were taken from early work; there might be more content by now!
+
+![example screenshot 1](/images/screenshot-1.webp) ![example screenshot 1](/images/screenshot-2.webp) ![example screenshot 1](/images/screenshot-3.webp) ![example screenshot 1](/images/screenshot-4.webp)
 
 # Installation and Use
 
