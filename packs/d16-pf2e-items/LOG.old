@@ -1,5 +1,3 @@
-2026/12/20-21:35:29.648 cfc Recovering log #17
-2026/12/20-21:35:29.648 cfc Level-0 table #19: started
-2026/12/20-21:35:29.652 cfc Level-0 table #19: 16903 bytes OK
-2026/12/20-21:35:29.655 cfc Delete type=0 #17
-2026/12/20-21:35:29.655 cfc Delete type=3 #16
+2026/12/20-21:35:58.131 3e5c Recovering log #20
+2026/12/20-21:35:58.136 3e5c Delete type=0 #20
+2026/12/20-21:35:58.136 3e5c Delete type=3 #18
