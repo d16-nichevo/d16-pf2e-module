@@ -25,6 +25,8 @@ This module is not really a polished public release. It is meant for myself and 
 
 If you want the content of this module, but, not the module itself, check out [my related GitHub project](https://github.com/d16-nichevo/d16-pf2e-docs), which gives you instructions and code for manual installation.
 
+For my collection of PF2e resources more generally, [click here](https://rpg.deck16.net/).
+
 # Example Content
 
 These are the kinds of things in this module. These screenshots were taken from early work; there might be more content by now!
